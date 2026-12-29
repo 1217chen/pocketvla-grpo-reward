@@ -13,6 +13,17 @@
   <img src="https://img.shields.io/badge/license-Apache%202.0-blue.svg" alt="license">
 </p>
 
+## 本仓库的改动：GRPO 奖励消融
+
+本仓库基于 [penpenzh/pocketvla](https://github.com/penpenzh/pocketvla)（Apache-2.0），在此之上做了 GRPO 奖励改进与单变量消融实验。改动与证据如下：
+
+- 代码改动：`pvla/grpo.py`（奖励 v2 分支）、`pvla/sim/arm2d.py`（新增 `min_ee_dist` 记录）、`pvla/config.py`（`reward_version` 开关）
+- 实验配置：`exp_grpo_reward/grpo_orig.yaml`、`exp_grpo_reward/grpo_shaped.yaml`
+- 实验结果（固定 500 场景、seed=42、其余参数冻结）：SFT 68.8% / GRPO 原版 64.2% / GRPO 改进 66.6%；改进奖励相对原版 +2.4pp，抓到但未放置失败 33→17
+- 负结果：该配置下 GRPO 未超过 SFT 基线；两臂最佳轮次分别在第 2/11 轮，之后不再提升（早停）。完整实验记录见 [证据链](evidence/2026-11-28_grpo_reward_ablation/00_README_证据链.md)
+- 权重：`exp_grpo_reward/orig/pocketvla-3m-grpo` 与 `exp_grpo_reward/shaped/pocketvla-3m-grpo`（各约 12MB，safetensors）
+- 复现：`python -m pvla grpo --config exp_grpo_reward/grpo_shaped.yaml`（SFT 权重需先按原 README 的流程生成；`dataset/` 与 `outputs_sft_3m/` 不随本仓库提供）
+
 ## 项目介绍
 🚀 **具身智能技术正迎来爆发式增长**，而 VLA（视觉-语言-动作模型）正是这场浪潮中核心的技术范式之一。本项目实现**从零开始搭建一个参数量仅 0.003B 的 VLA** ✨ —— 实现了极其轻量的场景，小到 💻 普通GPU 即可训练，快到 ⚡ 10分钟内跑完全流程。PocketVLA 由视觉编码器 👁️、语言模型主干 🧠 和动作头 🦾 三部分组成，与主流 VLA 结构相同；同时提供 **数据生成 → SFT 行为克隆 → GRPO 强化学习 → 推理评测 → OOD 泛化评测** 的端到端完整实现 🔄，可以以极小的成本来真正理解 VLA 算法的每一个环节，而不是停留在概念层面 💡。
 

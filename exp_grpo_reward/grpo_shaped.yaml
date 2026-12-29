@@ -1,0 +1,38 @@
+# GRPO 奖励单变量消融 · C 臂：原版奖励 + 够球进度分（reward_version: v2）
+# 与 grpo_orig.yaml 逐项一致；唯一变量 = reward_version（v1 -> v2）
+# v2 新增项：reach shaping，手到目标球最近距离越近加分越多，封顶 +0.2（不盖过成功 +1.0）
+seed: 42
+data:
+  dataset_dir: dataset
+model:
+  size: 3m
+  use_aux_heads: true
+  d_model: 160
+  n_layer: 3
+  d_ff: 1024
+  ch:
+  - 24
+  - 48
+  - 72
+  - 96
+  - 96
+  extra_blocks: 4
+  act_hidden:
+  - 1280
+  - 640
+  ground_hidden: 48
+grpo:
+  ckpt: outputs_sft_3m/train/pocketvla-3m
+  test_set: dataset/test.npz
+  output_dir: exp_grpo_reward/shaped
+  reward_version: v2
+  iterations: 100
+  group_size: 8
+  lr: 2.5e-05
+  episodes: 3000
+  eval_every: 0
+  gifs: 30
+  steps_per_domain: 20
+  aux_weight: 0.5
+  kl_coef: 2.0
+  early_stop: 20

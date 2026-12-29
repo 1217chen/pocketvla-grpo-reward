@@ -1,0 +1,156 @@
+[
+ {
+  "iteration": 1,
+  "mean_reward": 0.8181250393390656,
+  "group_success": 0.69375,
+  "loss": 0.0005303116766223562,
+  "steps_mean": 152.66666666666666
+ },
+ {
+  "iteration": 2,
+  "mean_reward": 1.0568996340036392,
+  "group_success": 0.86875,
+  "loss": 0.001366052683442831,
+  "steps_mean": 177.45
+ },
+ {
+  "iteration": 3,
+  "mean_reward": 0.7477838836610318,
+  "group_success": 0.64375,
+  "loss": 0.0011954013530875703,
+  "steps_mean": 130.31578947368422
+ },
+ {
+  "iteration": 4,
+  "mean_reward": 0.7791139662265778,
+  "group_success": 0.6625,
+  "loss": 0.0021945840279739867,
+  "steps_mean": 150.22222222222223
+ },
+ {
+  "iteration": 5,
+  "mean_reward": 0.9573448985815048,
+  "group_success": 0.79375,
+  "loss": 0.0016983678536857233,
+  "steps_mean": 156.47368421052633
+ },
+ {
+  "iteration": 6,
+  "mean_reward": 0.9472572684288025,
+  "group_success": 0.775,
+  "loss": 0.004154755016497802,
+  "steps_mean": 133.65
+ },
+ {
+  "iteration": 7,
+  "mean_reward": 0.8339748866856098,
+  "group_success": 0.7,
+  "loss": 0.00235361976875639,
+  "steps_mean": 164.33333333333334
+ },
+ {
+  "iteration": 8,
+  "mean_reward": 0.7907997306436301,
+  "group_success": 0.66875,
+  "loss": 0.0009650412206004452,
+  "steps_mean": 146.27777777777777
+ },
+ {
+  "iteration": 9,
+  "mean_reward": 0.8577230557799339,
+  "group_success": 0.725,
+  "loss": 0.0012575854212627745,
+  "steps_mean": 139.75
+ },
+ {
+  "iteration": 10,
+  "mean_reward": 0.9878150194883346,
+  "group_success": 0.8125,
+  "loss": 0.0029990564875333804,
+  "steps_mean": 143.2
+ },
+ {
+  "iteration": 11,
+  "mean_reward": 0.8633988283574581,
+  "group_success": 0.725,
+  "loss": 0.002285741906043289,
+  "steps_mean": 151.78947368421052
+ },
+ {
+  "iteration": 12,
+  "mean_reward": 0.7430116757750511,
+  "group_success": 0.63125,
+  "loss": 0.0023109470884695553,
+  "steps_mean": 161.47368421052633
+ },
+ {
+  "iteration": 13,
+  "mean_reward": 0.8157901043072343,
+  "group_success": 0.69375,
+  "loss": 0.00443353250241336,
+  "steps_mean": 161.78947368421052
+ },
+ {
+  "iteration": 14,
+  "mean_reward": 0.7940147124230862,
+  "group_success": 0.66875,
+  "loss": 0.00236532406913619,
+  "steps_mean": 143.78947368421052
+ },
+ {
+  "iteration": 15,
+  "mean_reward": 1.0474557548761367,
+  "group_success": 0.85625,
+  "loss": 0.0010705755277740537,
+  "steps_mean": 168.05
+ },
+ {
+  "iteration": 16,
+  "mean_reward": 0.8249914586544037,
+  "group_success": 0.6875,
+  "loss": 0.0027421982902322067,
+  "steps_mean": 124.05555555555556
+ },
+ {
+  "iteration": 17,
+  "mean_reward": 0.775989192724228,
+  "group_success": 0.6625,
+  "loss": 0.002505002138174237,
+  "steps_mean": 148.21052631578948
+ },
+ {
+  "iteration": 18,
+  "mean_reward": 0.9196023426949977,
+  "group_success": 0.7625,
+  "loss": 0.001277389896322826,
+  "steps_mean": 131.31578947368422
+ },
+ {
+  "iteration": 19,
+  "mean_reward": 0.9243199568241834,
+  "group_success": 0.775,
+  "loss": 0.0013787109674012754,
+  "steps_mean": 153.35
+ },
+ {
+  "iteration": 20,
+  "mean_reward": 0.8518043742980808,
+  "group_success": 0.71875,
+  "loss": 0.002529974992467032,
+  "steps_mean": 159.65
+ },
+ {
+  "iteration": 21,
+  "mean_reward": 0.8825462020933628,
+  "group_success": 0.7375,
+  "loss": 0.0014223208343537407,
+  "steps_mean": 130.1
+ },
+ {
+  "iteration": 22,
+  "mean_reward": 0.820539329200983,
+  "group_success": 0.6875,
+  "loss": 0.002069977031270456,
+  "steps_mean": 143.33333333333334
+ }
+]

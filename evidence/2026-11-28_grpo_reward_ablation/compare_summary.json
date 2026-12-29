@@ -1,0 +1,44 @@
+{
+ "A 臂 SFT\n(不做 RL)": {
+  "success_rate": 0.688,
+  "grasp_rate": 0.724,
+  "failure_taxonomy": {
+   "never_grasped": 133,
+   "grasped_wrong": 5,
+   "grasped_but_not_placed": 18
+  },
+  "per_color": {
+   "red": 0.7295597484276729,
+   "green": 0.6111111111111112,
+   "blue": 0.7329192546583851
+  }
+ },
+ "B 臂 GRPO\n原版奖励 v1": {
+  "success_rate": 0.642,
+  "grasp_rate": 0.708,
+  "failure_taxonomy": {
+   "never_grasped": 139,
+   "grasped_wrong": 7,
+   "grasped_but_not_placed": 33
+  },
+  "per_color": {
+   "red": 0.6163522012578616,
+   "green": 0.5777777777777777,
+   "blue": 0.7391304347826086
+  }
+ },
+ "C 臂 GRPO\n改进奖励 v2": {
+  "success_rate": 0.666,
+  "grasp_rate": 0.7,
+  "failure_taxonomy": {
+   "never_grasped": 144,
+   "grasped_wrong": 6,
+   "grasped_but_not_placed": 17
+  },
+  "per_color": {
+   "red": 0.6792452830188679,
+   "green": 0.6166666666666667,
+   "blue": 0.7080745341614907
+  }
+ }
+}

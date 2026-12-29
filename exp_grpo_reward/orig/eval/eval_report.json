@@ -1,0 +1,5095 @@
+{
+ "episodes": 500,
+ "test_set": "dataset/test.npz",
+ "model_size": "3m",
+ "use_aux_heads": true,
+ "success_rate": 0.642,
+ "grasp_rate": 0.708,
+ "place_overlap_frac": 1.0,
+ "place_dist_thresh": 0.12500000000054573,
+ "mean_final_ball_bin_dist": 0.3616232143741502,
+ "mean_steps_if_success": 30.389408099688474,
+ "final_dists": [
+  0.060168726857167946,
+  0.0719969492958017,
+  0.03725127349504615,
+  0.09246026795666051,
+  1.3427180380896335,
+  0.06526410461502008,
+  1.2635051269060777,
+  0.04082176291905493,
+  0.06142421897944909,
+  0.05276318785532746,
+  0.06420912976214913,
+  0.0796093315334754,
+  0.05225130495259113,
+  0.07756260659203283,
+  0.05394057389032636,
+  0.0772988558218792,
+  0.04621936097543725,
+  0.10498446836606676,
+  1.648632424988444,
+  0.07185747849935815,
+  0.04409945292822303,
+  0.05404932860800025,
+  1.6000585415967907,
+  0.8031650757352582,
+  0.09390030980280364,
+  0.07786901525814498,
+  0.027601602572043804,
+  1.0983090895058432,
+  1.7502835424672276,
+  1.5150366586848167,
+  0.0792546213598332,
+  0.999622484092918,
+  1.017593870621702,
+  0.05721921232077064,
+  0.07069488068199602,
+  0.8816121104674862,
+  0.06377775715329528,
+  0.1246439355382023,
+  0.051331451881490124,
+  1.2665650827603876,
+  0.05681846953222841,
+  0.05647727178119798,
+  0.0885241610542582,
+  0.06268461431362575,
+  0.3772335768960988,
+  0.056664670534145506,
+  1.384464742505846,
+  0.0772862760988067,
+  0.04220256955896969,
+  0.07516833125292016,
+  0.0514099639503323,
+  0.04674550998093267,
+  0.6838374094655695,
+  0.08402500777008856,
+  0.08871503628840394,
+  0.05826206567409029,
+  1.3422146044094072,
+  0.03666812556845014,
+  0.7147433798604408,
+  0.05386122296486515,
+  1.4202806110505022,
+  0.6681379441446619,
+  0.35381831193319635,
+  0.061805624350065,
+  0.9670248919516249,
+  1.116945299442748,
+  0.4985712665199207,
+  0.969638330170098,
+  0.037913530755969586,
+  0.08610591607907503,
+  0.06156348611699333,
+  0.04171462087073776,
+  0.47326858170242053,
+  0.06618715448987758,
+  0.06610559978797582,
+  0.057533844565986474,
+  0.05443508539958181,
+  0.06682425269493032,
+  0.026716324524628413,
+  0.03344406518141331,
+  0.06539192246564948,
+  0.05483826502961342,
+  0.0416964840202513,
+  0.026618405826976527,
+  0.08557941640843071,
+  0.04310799552978191,
+  1.610103665705655,
+  1.6065600349041789,
+  0.0560470626774606,
+  0.08486453729801684,
+  0.049607522941829026,
+  0.06561710641409182,
+  1.226152796947157,
+  0.055534250347498974,
+  0.07800703270449696,
+  0.040119838716801255,
+  0.06624306698738656,
+  0.08842608968067868,
+  0.05783899742474724,
+  0.04278292591690574,
+  0.03721723256264276,
+  0.12146991154131345,
+  0.04428695691680562,
+  0.06396604339558555,
+  0.06229607503144465,
+  0.04422067063445403,
+  0.051836549213835216,
+  0.09974768263471333,
+  0.0610089491661393,
+  0.07229254603516026,
+  0.08993110377501078,
+  0.0379194398098592,
+  0.908976123696917,
+  1.2917219896869276,
+  0.05887388216960757,
+  1.5381745113762277,
+  0.10162701040855507,
+  0.04192358744441636,
+  0.0446046914324503,
+  0.04971543500331181,
+  0.04807495167688388,
+  0.03422000468751246,
+  1.0908237606419364,
+  0.6742697857147429,
+  0.07352829458629657,
+  1.237756313253586,
+  0.019719160412955055,
+  0.058505827080149585,
+  0.03356284939953825,
+  0.44057425979563053,
+  1.090532913641929,
+  0.7549181497550163,
+  0.5935408811229337,
+  1.3330704587349738,
+  0.055753566531374824,
+  0.05778871913299055,
+  0.0684949411441153,
+  0.07021239337530502,
+  0.648081715990867,
+  0.06902717824889318,
+  0.07679239863583918,
+  0.8159873497176134,
+  0.08639941930926537,
+  0.353674747794799,
+  0.5730523426443509,
+  1.313019900719904,
+  0.039682895990785456,
+  0.04212345689794953,
+  1.5722222188280028,
+  1.2320265827653303,
+  1.3125503400685399,
+  1.344644189211001,
+  0.04461297679345053,
+  0.06762095619434293,
+  0.05413094684301929,
+  1.2294586138376873,
+  1.303516902084887,
+  0.4783158710266629,
+  0.05956583471466881,
+  0.03811359154349809,
+  0.082023871863148,
+  0.08018166001785497,
+  0.04378749917951055,
+  0.0711509884774517,
+  0.055443473760962425,
+  0.045779791140640666,
+  0.08091492302673824,
+  1.2727223046681597,
+  0.2776011927467662,
+  0.06012461299831117,
+  0.07306938818196437,
+  0.05426239433427016,
+  0.9425880936276378,
+  0.040815751369004026,
+  0.046195378767790396,
+  0.06661821376824341,
+  0.6176493350929978,
+  0.08680549305636476,
+  0.050788237119823554,
+  0.8942822394286419,
+  0.03335879666094866,
+  0.06648649689948982,
+  0.0162911702670906,
+  0.047108011294233955,
+  0.0707215466232389,
+  0.053796458924003185,
+  0.06454099419015875,
+  0.05177554720679444,
+  0.03668883445291379,
+  0.15411733349427084,
+  0.02925822547254188,
+  0.06690070375604401,
+  0.015152109369579479,
+  0.7962554355231728,
+  0.04965954367981992,
+  0.04195443597190258,
+  0.04779049683116123,
+  1.013510170978785,
+  1.03378264775698,
+  1.560657754347959,
+  0.10532368358384497,
+  0.5851875902009926,
+  0.069355924228587,
+  1.4203628912043131,
+  0.8964148491645052,
+  0.06355751073871851,
+  0.07042771458629485,
+  0.07117018773630657,
+  0.037599685265043245,
+  0.1257280251757499,
+  0.08743863380701075,
+  0.06224599683167268,
+  0.80859796806626,
+  0.06527647693615013,
+  0.06475045869648773,
+  1.395782442546756,
+  0.04295354700562266,
+  0.05169260015136726,
+  0.546712695977367,
+  1.1601477479208049,
+  0.591430381647088,
+  1.3389506566742644,
+  1.3940583193445133,
+  0.04540571875481479,
+  0.043839130547523024,
+  1.1559847770510896,
+  0.0529374288986222,
+  1.5505800116143982,
+  1.2803414973218141,
+  1.1959777184529747,
+  0.07804248526767535,
+  0.06969772708318919,
+  0.05753220137432133,
+  0.08161974506423231,
+  0.06277432462263514,
+  0.05313292137405938,
+  1.2037141089996255,
+  1.6373838236028793,
+  0.0830768363088568,
+  0.030120971784077053,
+  0.0659065147389894,
+  0.04916416831007434,
+  0.06309704306282182,
+  0.057909415351057446,
+  0.5707109834935978,
+  1.2836316955789464,
+  1.2666422229081382,
+  0.04865443661971422,
+  1.0023737076619752,
+  1.629637302890036,
+  0.06634461550694724,
+  0.08344206424255217,
+  0.05971378116789062,
+  0.05789830046597168,
+  0.0817776652027766,
+  0.03823405524684467,
+  0.07307063101724973,
+  0.05945706359049609,
+  0.05023141475319679,
+  0.0843919984173851,
+  1.1515266469290293,
+  1.0011726394264047,
+  1.1202214527224792,
+  0.08249420692508776,
+  0.0393617604677461,
+  0.05449539163636692,
+  0.07736365835568632,
+  0.20012153309012976,
+  0.5457278778016456,
+  0.06740683514633386,
+  0.044305964844294686,
+  1.6682208264207121,
+  1.360408125897942,
+  0.041505823082948465,
+  0.05200969718586599,
+  0.8974195048342267,
+  0.08130335001037227,
+  0.05897273248937243,
+  0.06333683096556769,
+  0.07383641441782055,
+  0.06040512122153109,
+  1.5211332802711957,
+  0.06871577651400029,
+  0.04949477752293047,
+  0.6901173875459214,
+  0.07058748432605866,
+  0.08372232052644378,
+  0.08232335095256478,
+  0.6601659575642042,
+  0.02698585882998825,
+  1.500111308725956,
+  1.4472382163300919,
+  0.650380596429967,
+  0.07536915657289542,
+  0.06931338174563009,
+  0.06529684023163253,
+  0.04348279890794004,
+  0.04437940588414846,
+  0.40620143993636776,
+  0.061072220255057194,
+  0.041660853696766684,
+  0.7679562288063109,
+  0.055979407271098104,
+  0.06741572438092334,
+  0.04655882846095259,
+  0.850593803359923,
+  0.06249041037541771,
+  0.6234914169746888,
+  0.4469676738029526,
+  0.07522312916398968,
+  0.0655163631052015,
+  0.9686285848293341,
+  0.05945302658394823,
+  0.3572280081062947,
+  1.356789935801704,
+  0.06562918200014546,
+  1.0776632826039187,
+  0.05722604315804397,
+  0.06809997315426813,
+  0.09014193615950224,
+  0.9243896152833209,
+  0.045310504769451164,
+  0.04081577346660892,
+  0.042764436108282095,
+  0.03546199361336712,
+  0.03815568810014432,
+  1.1383875908956023,
+  0.8591060325729976,
+  0.7469341229022928,
+  0.058053539868786745,
+  0.04382390993573779,
+  1.3685086563661222,
+  0.06079073182926062,
+  0.009602464938655868,
+  0.16737978265520034,
+  0.386208668582868,
+  0.06241733428261022,
+  0.08939057684417728,
+  0.1071832689705022,
+  0.17777535766245767,
+  0.8217232720115506,
+  0.041497505049773835,
+  0.06897990606835458,
+  0.06627144831698732,
+  0.021721309264516223,
+  0.11402879776432812,
+  0.6788173813623579,
+  0.45596902748873464,
+  0.05012339513383002,
+  1.3474510671030817,
+  0.05798948328380925,
+  1.2654791519615516,
+  0.06358905860167059,
+  0.06842555656859471,
+  0.08457307266117972,
+  0.028745195580494088,
+  1.3716499710331256,
+  0.06317004503362246,
+  0.06179104860144369,
+  0.05615852726640228,
+  0.07691023919799098,
+  0.07133030938785517,
+  0.08029368214507719,
+  0.06675145902165436,
+  0.06553197621120631,
+  0.8608241365149973,
+  0.06773563119202658,
+  0.0605335981785872,
+  0.06502196762104569,
+  1.7880804679079652,
+  1.2584283809870411,
+  0.05353535994507973,
+  0.03260298753107364,
+  0.04309377782868332,
+  0.0553174620359475,
+  0.8527108764899378,
+  1.1763942379606214,
+  0.08952707832188112,
+  0.038282284216464804,
+  0.0790668197316098,
+  1.330703742035322,
+  0.04490222745781986,
+  0.074982725723004,
+  0.7734474463454644,
+  0.828769319436722,
+  1.2504100115674632,
+  0.06976936425504981,
+  0.10415788541408784,
+  0.48111639606548406,
+  0.07445263071263639,
+  0.055959538225562384,
+  0.041427662989531266,
+  0.08322298240540389,
+  0.0808098155276708,
+  0.0592155572283456,
+  0.05047131813235859,
+  0.0614162085698188,
+  0.0461902529683671,
+  0.9982286916378549,
+  0.08038356748072478,
+  0.42667171653354513,
+  0.029201410456147544,
+  0.07392520300313045,
+  0.3601901615890547,
+  0.0576223466647428,
+  0.9669613426031984,
+  0.20109748022013907,
+  0.06604910299577404,
+  0.8287537219465035,
+  0.08934156166907795,
+  0.07170586024676326,
+  0.08743666043058043,
+  0.048075940492771335,
+  0.07772989458764533,
+  0.061607221887435164,
+  1.6940007503775159,
+  1.088577216025132,
+  0.06278503604722999,
+  1.6854563760377865,
+  0.044255323662156065,
+  0.4610383236912828,
+  0.06576490231746562,
+  0.08306309437176392,
+  0.058093650514688074,
+  0.060494554234491335,
+  0.03757097609602297,
+  0.09618581751227678,
+  0.04535124272923331,
+  0.05834536768926144,
+  0.04509917613247055,
+  0.06051334577367342,
+  0.03483336914416262,
+  0.12096798644007324,
+  0.054349073911698145,
+  0.0883877392847362,
+  1.5644610020398655,
+  0.05346059476169139,
+  0.0643460928521294,
+  0.06648099408370384,
+  0.9312764142112838,
+  0.06751459221702069,
+  0.07442714022711729,
+  0.9065160726447782,
+  0.04931135080195306,
+  0.06446307687309469,
+  0.03728939121384628,
+  1.222604586546933,
+  0.07280064716753779,
+  0.07447535375862725,
+  0.1134024011484905,
+  0.056593995282405524,
+  0.050192823286815264,
+  0.06141887973468026,
+  0.9921025571776597,
+  0.06759622717429146,
+  0.027288069920528273,
+  0.9438468323259729,
+  0.020271479874227834,
+  0.08548627586732258,
+  0.04695091068010115,
+  1.2707318719432183,
+  0.02023297814487206,
+  0.08207424091795572,
+  0.7399135208111,
+  1.114066473953775,
+  0.08094505910971543,
+  0.056327362369208676,
+  0.05762042789188537,
+  0.03757995469812622,
+  0.09222848542136643,
+  0.04877663830536745,
+  0.06694959275559464,
+  0.0732687625201835,
+  0.654510829013298,
+  1.302629236102006,
+  0.05259170335015282,
+  0.06328593120044476,
+  0.8735574564580081,
+  0.06855718370654666,
+  1.6298885388932425,
+  0.05612210636198277,
+  0.06865388289803309,
+  0.03960363128577129,
+  0.09700292864412143,
+  0.054912620223380434,
+  0.03329576354450705,
+  0.0575146650369232,
+  0.9188705948718291,
+  0.9272281396646521,
+  0.07417060464707301,
+  1.3068351457515033,
+  1.2139301075887794,
+  1.6437417023718341,
+  0.053251238044913524,
+  0.03502438410585086,
+  0.05034517028673107,
+  0.0675011217416621,
+  1.3235168051397082,
+  0.03789804097843516,
+  0.048512975800324695
+ ],
+ "failure_taxonomy": {
+  "never_grasped": 139,
+  "grasped_wrong": 7,
+  "grasped_but_not_placed": 33
+ },
+ "per_color": {
+  "red": {
+   "success_rate": 0.6163522012578616,
+   "grasp_rate": 0.660377358490566,
+   "n": 159,
+   "mean_final_ball_bin_dist": 0.41257238944207764,
+   "mean_steps": 30.5
+  },
+  "green": {
+   "success_rate": 0.5777777777777777,
+   "grasp_rate": 0.6722222222222223,
+   "n": 180,
+   "mean_final_ball_bin_dist": 0.3968645642018891,
+   "mean_steps": 29.875
+  },
+  "blue": {
+   "success_rate": 0.7391304347826086,
+   "grasp_rate": 0.7950310559006211,
+   "n": 161,
+   "mean_final_ball_bin_dist": 0.27190668142512253,
+   "mean_steps": 30.747899159663866
+  }
+ },
+ "results": [
+  {
+   "episode": 0,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 41,
+   "success": true,
+   "final_ball_bin_dist": 0.060168726857167946
+  },
+  {
+   "episode": 1,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 13,
+   "success": true,
+   "final_ball_bin_dist": 0.0719969492958017
+  },
+  {
+   "episode": 2,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 23,
+   "success": true,
+   "final_ball_bin_dist": 0.03725127349504615
+  },
+  {
+   "episode": 3,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 27,
+   "success": true,
+   "final_ball_bin_dist": 0.09246026795666051
+  },
+  {
+   "episode": 4,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.3427180380896335
+  },
+  {
+   "episode": 5,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 30,
+   "success": true,
+   "final_ball_bin_dist": 0.06526410461502008
+  },
+  {
+   "episode": 6,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.2635051269060777
+  },
+  {
+   "episode": 7,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 44,
+   "success": true,
+   "final_ball_bin_dist": 0.04082176291905493
+  },
+  {
+   "episode": 8,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 31,
+   "success": true,
+   "final_ball_bin_dist": 0.06142421897944909
+  },
+  {
+   "episode": 9,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 40,
+   "success": true,
+   "final_ball_bin_dist": 0.05276318785532746
+  },
+  {
+   "episode": 10,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 30,
+   "success": true,
+   "final_ball_bin_dist": 0.06420912976214913
+  },
+  {
+   "episode": 11,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 54,
+   "success": true,
+   "final_ball_bin_dist": 0.0796093315334754
+  },
+  {
+   "episode": 12,
+   "instruction": "put the red ball into the bin",
+   "commanded": "red",
+   "steps": 31,
+   "success": true,
+   "final_ball_bin_dist": 0.05225130495259113
+  },
+  {
+   "episode": 13,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 28,
+   "success": true,
+   "final_ball_bin_dist": 0.07756260659203283
+  },
+  {
+   "episode": 14,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 43,
+   "success": true,
+   "final_ball_bin_dist": 0.05394057389032636
+  },
+  {
+   "episode": 15,
+   "instruction": "put the red ball into the bin",
+   "commanded": "red",
+   "steps": 71,
+   "success": true,
+   "final_ball_bin_dist": 0.0772988558218792
+  },
+  {
+   "episode": 16,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 22,
+   "success": true,
+   "final_ball_bin_dist": 0.04621936097543725
+  },
+  {
+   "episode": 17,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.10498446836606676
+  },
+  {
+   "episode": 18,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.648632424988444
+  },
+  {
+   "episode": 19,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 65,
+   "success": true,
+   "final_ball_bin_dist": 0.07185747849935815
+  },
+  {
+   "episode": 20,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 40,
+   "success": true,
+   "final_ball_bin_dist": 0.04409945292822303
+  },
+  {
+   "episode": 21,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 24,
+   "success": true,
+   "final_ball_bin_dist": 0.05404932860800025
+  },
+  {
+   "episode": 22,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.6000585415967907
+  },
+  {
+   "episode": 23,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.8031650757352582
+  },
+  {
+   "episode": 24,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 36,
+   "success": true,
+   "final_ball_bin_dist": 0.09390030980280364
+  },
+  {
+   "episode": 25,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 41,
+   "success": true,
+   "final_ball_bin_dist": 0.07786901525814498
+  },
+  {
+   "episode": 26,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 37,
+   "success": true,
+   "final_ball_bin_dist": 0.027601602572043804
+  },
+  {
+   "episode": 27,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.0983090895058432
+  },
+  {
+   "episode": 28,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.7502835424672276
+  },
+  {
+   "episode": 29,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.5150366586848167
+  },
+  {
+   "episode": 30,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 21,
+   "success": true,
+   "final_ball_bin_dist": 0.0792546213598332
+  },
+  {
+   "episode": 31,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.999622484092918
+  },
+  {
+   "episode": 32,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.017593870621702
+  },
+  {
+   "episode": 33,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 29,
+   "success": true,
+   "final_ball_bin_dist": 0.05721921232077064
+  },
+  {
+   "episode": 34,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 16,
+   "success": true,
+   "final_ball_bin_dist": 0.07069488068199602
+  },
+  {
+   "episode": 35,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.8816121104674862
+  },
+  {
+   "episode": 36,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 40,
+   "success": true,
+   "final_ball_bin_dist": 0.06377775715329528
+  },
+  {
+   "episode": 37,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.1246439355382023
+  },
+  {
+   "episode": 38,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 14,
+   "success": true,
+   "final_ball_bin_dist": 0.051331451881490124
+  },
+  {
+   "episode": 39,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.2665650827603876
+  },
+  {
+   "episode": 40,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 18,
+   "success": true,
+   "final_ball_bin_dist": 0.05681846953222841
+  },
+  {
+   "episode": 41,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 27,
+   "success": true,
+   "final_ball_bin_dist": 0.05647727178119798
+  },
+  {
+   "episode": 42,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 37,
+   "success": true,
+   "final_ball_bin_dist": 0.0885241610542582
+  },
+  {
+   "episode": 43,
+   "instruction": "put the red ball into the bin",
+   "commanded": "red",
+   "steps": 34,
+   "success": true,
+   "final_ball_bin_dist": 0.06268461431362575
+  },
+  {
+   "episode": 44,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.3772335768960988
+  },
+  {
+   "episode": 45,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 42,
+   "success": true,
+   "final_ball_bin_dist": 0.056664670534145506
+  },
+  {
+   "episode": 46,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.384464742505846
+  },
+  {
+   "episode": 47,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 55,
+   "success": true,
+   "final_ball_bin_dist": 0.0772862760988067
+  },
+  {
+   "episode": 48,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 29,
+   "success": true,
+   "final_ball_bin_dist": 0.04220256955896969
+  },
+  {
+   "episode": 49,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 24,
+   "success": true,
+   "final_ball_bin_dist": 0.07516833125292016
+  },
+  {
+   "episode": 50,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 53,
+   "success": true,
+   "final_ball_bin_dist": 0.0514099639503323
+  },
+  {
+   "episode": 51,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 28,
+   "success": true,
+   "final_ball_bin_dist": 0.04674550998093267
+  },
+  {
+   "episode": 52,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.6838374094655695
+  },
+  {
+   "episode": 53,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 35,
+   "success": true,
+   "final_ball_bin_dist": 0.08402500777008856
+  },
+  {
+   "episode": 54,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.08871503628840394
+  },
+  {
+   "episode": 55,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 31,
+   "success": true,
+   "final_ball_bin_dist": 0.05826206567409029
+  },
+  {
+   "episode": 56,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.3422146044094072
+  },
+  {
+   "episode": 57,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 16,
+   "success": true,
+   "final_ball_bin_dist": 0.03666812556845014
+  },
+  {
+   "episode": 58,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.7147433798604408
+  },
+  {
+   "episode": 59,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 18,
+   "success": true,
+   "final_ball_bin_dist": 0.05386122296486515
+  },
+  {
+   "episode": 60,
+   "instruction": "put the red ball into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.4202806110505022
+  },
+  {
+   "episode": 61,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.6681379441446619
+  },
+  {
+   "episode": 62,
+   "instruction": "put the red ball into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.35381831193319635
+  },
+  {
+   "episode": 63,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 21,
+   "success": true,
+   "final_ball_bin_dist": 0.061805624350065
+  },
+  {
+   "episode": 64,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.9670248919516249
+  },
+  {
+   "episode": 65,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.116945299442748
+  },
+  {
+   "episode": 66,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.4985712665199207
+  },
+  {
+   "episode": 67,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.969638330170098
+  },
+  {
+   "episode": 68,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 28,
+   "success": true,
+   "final_ball_bin_dist": 0.037913530755969586
+  },
+  {
+   "episode": 69,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 47,
+   "success": true,
+   "final_ball_bin_dist": 0.08610591607907503
+  },
+  {
+   "episode": 70,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 44,
+   "success": true,
+   "final_ball_bin_dist": 0.06156348611699333
+  },
+  {
+   "episode": 71,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 32,
+   "success": true,
+   "final_ball_bin_dist": 0.04171462087073776
+  },
+  {
+   "episode": 72,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.47326858170242053
+  },
+  {
+   "episode": 73,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 28,
+   "success": true,
+   "final_ball_bin_dist": 0.06618715448987758
+  },
+  {
+   "episode": 74,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 21,
+   "success": true,
+   "final_ball_bin_dist": 0.06610559978797582
+  },
+  {
+   "episode": 75,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 15,
+   "success": true,
+   "final_ball_bin_dist": 0.057533844565986474
+  },
+  {
+   "episode": 76,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 23,
+   "success": true,
+   "final_ball_bin_dist": 0.05443508539958181
+  },
+  {
+   "episode": 77,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 39,
+   "success": true,
+   "final_ball_bin_dist": 0.06682425269493032
+  },
+  {
+   "episode": 78,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 15,
+   "success": true,
+   "final_ball_bin_dist": 0.026716324524628413
+  },
+  {
+   "episode": 79,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 37,
+   "success": true,
+   "final_ball_bin_dist": 0.03344406518141331
+  },
+  {
+   "episode": 80,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 36,
+   "success": true,
+   "final_ball_bin_dist": 0.06539192246564948
+  },
+  {
+   "episode": 81,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 17,
+   "success": true,
+   "final_ball_bin_dist": 0.05483826502961342
+  },
+  {
+   "episode": 82,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 19,
+   "success": true,
+   "final_ball_bin_dist": 0.0416964840202513
+  },
+  {
+   "episode": 83,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 40,
+   "success": true,
+   "final_ball_bin_dist": 0.026618405826976527
+  },
+  {
+   "episode": 84,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 26,
+   "success": true,
+   "final_ball_bin_dist": 0.08557941640843071
+  },
+  {
+   "episode": 85,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 37,
+   "success": true,
+   "final_ball_bin_dist": 0.04310799552978191
+  },
+  {
+   "episode": 86,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.610103665705655
+  },
+  {
+   "episode": 87,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.6065600349041789
+  },
+  {
+   "episode": 88,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 21,
+   "success": true,
+   "final_ball_bin_dist": 0.0560470626774606
+  },
+  {
+   "episode": 89,
+   "instruction": "put the red ball into the bin",
+   "commanded": "red",
+   "steps": 11,
+   "success": true,
+   "final_ball_bin_dist": 0.08486453729801684
+  },
+  {
+   "episode": 90,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 20,
+   "success": true,
+   "final_ball_bin_dist": 0.049607522941829026
+  },
+  {
+   "episode": 91,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 33,
+   "success": true,
+   "final_ball_bin_dist": 0.06561710641409182
+  },
+  {
+   "episode": 92,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.226152796947157
+  },
+  {
+   "episode": 93,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 45,
+   "success": true,
+   "final_ball_bin_dist": 0.055534250347498974
+  },
+  {
+   "episode": 94,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 44,
+   "success": true,
+   "final_ball_bin_dist": 0.07800703270449696
+  },
+  {
+   "episode": 95,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 18,
+   "success": true,
+   "final_ball_bin_dist": 0.040119838716801255
+  },
+  {
+   "episode": 96,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 24,
+   "success": true,
+   "final_ball_bin_dist": 0.06624306698738656
+  },
+  {
+   "episode": 97,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 34,
+   "success": true,
+   "final_ball_bin_dist": 0.08842608968067868
+  },
+  {
+   "episode": 98,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 18,
+   "success": true,
+   "final_ball_bin_dist": 0.05783899742474724
+  },
+  {
+   "episode": 99,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 40,
+   "success": true,
+   "final_ball_bin_dist": 0.04278292591690574
+  },
+  {
+   "episode": 100,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 21,
+   "success": true,
+   "final_ball_bin_dist": 0.03721723256264276
+  },
+  {
+   "episode": 101,
+   "instruction": "put the red ball into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.12146991154131345
+  },
+  {
+   "episode": 102,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 32,
+   "success": true,
+   "final_ball_bin_dist": 0.04428695691680562
+  },
+  {
+   "episode": 103,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 24,
+   "success": true,
+   "final_ball_bin_dist": 0.06396604339558555
+  },
+  {
+   "episode": 104,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 24,
+   "success": true,
+   "final_ball_bin_dist": 0.06229607503144465
+  },
+  {
+   "episode": 105,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 15,
+   "success": true,
+   "final_ball_bin_dist": 0.04422067063445403
+  },
+  {
+   "episode": 106,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 29,
+   "success": true,
+   "final_ball_bin_dist": 0.051836549213835216
+  },
+  {
+   "episode": 107,
+   "instruction": "put the red ball into the bin",
+   "commanded": "red",
+   "steps": 24,
+   "success": true,
+   "final_ball_bin_dist": 0.09974768263471333
+  },
+  {
+   "episode": 108,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 20,
+   "success": true,
+   "final_ball_bin_dist": 0.0610089491661393
+  },
+  {
+   "episode": 109,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 37,
+   "success": true,
+   "final_ball_bin_dist": 0.07229254603516026
+  },
+  {
+   "episode": 110,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 29,
+   "success": true,
+   "final_ball_bin_dist": 0.08993110377501078
+  },
+  {
+   "episode": 111,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 36,
+   "success": true,
+   "final_ball_bin_dist": 0.0379194398098592
+  },
+  {
+   "episode": 112,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.908976123696917
+  },
+  {
+   "episode": 113,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.2917219896869276
+  },
+  {
+   "episode": 114,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 35,
+   "success": true,
+   "final_ball_bin_dist": 0.05887388216960757
+  },
+  {
+   "episode": 115,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.5381745113762277
+  },
+  {
+   "episode": 116,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.10162701040855507
+  },
+  {
+   "episode": 117,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 15,
+   "success": true,
+   "final_ball_bin_dist": 0.04192358744441636
+  },
+  {
+   "episode": 118,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 30,
+   "success": true,
+   "final_ball_bin_dist": 0.0446046914324503
+  },
+  {
+   "episode": 119,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 19,
+   "success": true,
+   "final_ball_bin_dist": 0.04971543500331181
+  },
+  {
+   "episode": 120,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 17,
+   "success": true,
+   "final_ball_bin_dist": 0.04807495167688388
+  },
+  {
+   "episode": 121,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 19,
+   "success": true,
+   "final_ball_bin_dist": 0.03422000468751246
+  },
+  {
+   "episode": 122,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.0908237606419364
+  },
+  {
+   "episode": 123,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.6742697857147429
+  },
+  {
+   "episode": 124,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 33,
+   "success": true,
+   "final_ball_bin_dist": 0.07352829458629657
+  },
+  {
+   "episode": 125,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.237756313253586
+  },
+  {
+   "episode": 126,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 25,
+   "success": true,
+   "final_ball_bin_dist": 0.019719160412955055
+  },
+  {
+   "episode": 127,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 61,
+   "success": true,
+   "final_ball_bin_dist": 0.058505827080149585
+  },
+  {
+   "episode": 128,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 38,
+   "success": true,
+   "final_ball_bin_dist": 0.03356284939953825
+  },
+  {
+   "episode": 129,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.44057425979563053
+  },
+  {
+   "episode": 130,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.090532913641929
+  },
+  {
+   "episode": 131,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.7549181497550163
+  },
+  {
+   "episode": 132,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.5935408811229337
+  },
+  {
+   "episode": 133,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.3330704587349738
+  },
+  {
+   "episode": 134,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 43,
+   "success": true,
+   "final_ball_bin_dist": 0.055753566531374824
+  },
+  {
+   "episode": 135,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 16,
+   "success": true,
+   "final_ball_bin_dist": 0.05778871913299055
+  },
+  {
+   "episode": 136,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 39,
+   "success": true,
+   "final_ball_bin_dist": 0.0684949411441153
+  },
+  {
+   "episode": 137,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 19,
+   "success": true,
+   "final_ball_bin_dist": 0.07021239337530502
+  },
+  {
+   "episode": 138,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.648081715990867
+  },
+  {
+   "episode": 139,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 36,
+   "success": true,
+   "final_ball_bin_dist": 0.06902717824889318
+  },
+  {
+   "episode": 140,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 28,
+   "success": true,
+   "final_ball_bin_dist": 0.07679239863583918
+  },
+  {
+   "episode": 141,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.8159873497176134
+  },
+  {
+   "episode": 142,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 18,
+   "success": true,
+   "final_ball_bin_dist": 0.08639941930926537
+  },
+  {
+   "episode": 143,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.353674747794799
+  },
+  {
+   "episode": 144,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.5730523426443509
+  },
+  {
+   "episode": 145,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.313019900719904
+  },
+  {
+   "episode": 146,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 16,
+   "success": true,
+   "final_ball_bin_dist": 0.039682895990785456
+  },
+  {
+   "episode": 147,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 11,
+   "success": true,
+   "final_ball_bin_dist": 0.04212345689794953
+  },
+  {
+   "episode": 148,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.5722222188280028
+  },
+  {
+   "episode": 149,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.2320265827653303
+  },
+  {
+   "episode": 150,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.3125503400685399
+  },
+  {
+   "episode": 151,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.344644189211001
+  },
+  {
+   "episode": 152,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 41,
+   "success": true,
+   "final_ball_bin_dist": 0.04461297679345053
+  },
+  {
+   "episode": 153,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 8,
+   "success": true,
+   "final_ball_bin_dist": 0.06762095619434293
+  },
+  {
+   "episode": 154,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 36,
+   "success": true,
+   "final_ball_bin_dist": 0.05413094684301929
+  },
+  {
+   "episode": 155,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.2294586138376873
+  },
+  {
+   "episode": 156,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.303516902084887
+  },
+  {
+   "episode": 157,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.4783158710266629
+  },
+  {
+   "episode": 158,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 23,
+   "success": true,
+   "final_ball_bin_dist": 0.05956583471466881
+  },
+  {
+   "episode": 159,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 40,
+   "success": true,
+   "final_ball_bin_dist": 0.03811359154349809
+  },
+  {
+   "episode": 160,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 44,
+   "success": true,
+   "final_ball_bin_dist": 0.082023871863148
+  },
+  {
+   "episode": 161,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 31,
+   "success": true,
+   "final_ball_bin_dist": 0.08018166001785497
+  },
+  {
+   "episode": 162,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 35,
+   "success": true,
+   "final_ball_bin_dist": 0.04378749917951055
+  },
+  {
+   "episode": 163,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 36,
+   "success": true,
+   "final_ball_bin_dist": 0.0711509884774517
+  },
+  {
+   "episode": 164,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 23,
+   "success": true,
+   "final_ball_bin_dist": 0.055443473760962425
+  },
+  {
+   "episode": 165,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 25,
+   "success": true,
+   "final_ball_bin_dist": 0.045779791140640666
+  },
+  {
+   "episode": 166,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 45,
+   "success": true,
+   "final_ball_bin_dist": 0.08091492302673824
+  },
+  {
+   "episode": 167,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.2727223046681597
+  },
+  {
+   "episode": 168,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.2776011927467662
+  },
+  {
+   "episode": 169,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 22,
+   "success": true,
+   "final_ball_bin_dist": 0.06012461299831117
+  },
+  {
+   "episode": 170,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.07306938818196437
+  },
+  {
+   "episode": 171,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 18,
+   "success": true,
+   "final_ball_bin_dist": 0.05426239433427016
+  },
+  {
+   "episode": 172,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.9425880936276378
+  },
+  {
+   "episode": 173,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 20,
+   "success": true,
+   "final_ball_bin_dist": 0.040815751369004026
+  },
+  {
+   "episode": 174,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 24,
+   "success": true,
+   "final_ball_bin_dist": 0.046195378767790396
+  },
+  {
+   "episode": 175,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 30,
+   "success": true,
+   "final_ball_bin_dist": 0.06661821376824341
+  },
+  {
+   "episode": 176,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.6176493350929978
+  },
+  {
+   "episode": 177,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 35,
+   "success": true,
+   "final_ball_bin_dist": 0.08680549305636476
+  },
+  {
+   "episode": 178,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 14,
+   "success": true,
+   "final_ball_bin_dist": 0.050788237119823554
+  },
+  {
+   "episode": 179,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.8942822394286419
+  },
+  {
+   "episode": 180,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 34,
+   "success": true,
+   "final_ball_bin_dist": 0.03335879666094866
+  },
+  {
+   "episode": 181,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 20,
+   "success": true,
+   "final_ball_bin_dist": 0.06648649689948982
+  },
+  {
+   "episode": 182,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 31,
+   "success": true,
+   "final_ball_bin_dist": 0.0162911702670906
+  },
+  {
+   "episode": 183,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 39,
+   "success": true,
+   "final_ball_bin_dist": 0.047108011294233955
+  },
+  {
+   "episode": 184,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 17,
+   "success": true,
+   "final_ball_bin_dist": 0.0707215466232389
+  },
+  {
+   "episode": 185,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 29,
+   "success": true,
+   "final_ball_bin_dist": 0.053796458924003185
+  },
+  {
+   "episode": 186,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 35,
+   "success": true,
+   "final_ball_bin_dist": 0.06454099419015875
+  },
+  {
+   "episode": 187,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 30,
+   "success": true,
+   "final_ball_bin_dist": 0.05177554720679444
+  },
+  {
+   "episode": 188,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 17,
+   "success": true,
+   "final_ball_bin_dist": 0.03668883445291379
+  },
+  {
+   "episode": 189,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.15411733349427084
+  },
+  {
+   "episode": 190,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 38,
+   "success": true,
+   "final_ball_bin_dist": 0.02925822547254188
+  },
+  {
+   "episode": 191,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 22,
+   "success": true,
+   "final_ball_bin_dist": 0.06690070375604401
+  },
+  {
+   "episode": 192,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 29,
+   "success": true,
+   "final_ball_bin_dist": 0.015152109369579479
+  },
+  {
+   "episode": 193,
+   "instruction": "put the red ball into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.7962554355231728
+  },
+  {
+   "episode": 194,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 42,
+   "success": true,
+   "final_ball_bin_dist": 0.04965954367981992
+  },
+  {
+   "episode": 195,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 45,
+   "success": true,
+   "final_ball_bin_dist": 0.04195443597190258
+  },
+  {
+   "episode": 196,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 38,
+   "success": true,
+   "final_ball_bin_dist": 0.04779049683116123
+  },
+  {
+   "episode": 197,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.013510170978785
+  },
+  {
+   "episode": 198,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.03378264775698
+  },
+  {
+   "episode": 199,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.560657754347959
+  },
+  {
+   "episode": 200,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 28,
+   "success": true,
+   "final_ball_bin_dist": 0.10532368358384497
+  },
+  {
+   "episode": 201,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.5851875902009926
+  },
+  {
+   "episode": 202,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 37,
+   "success": true,
+   "final_ball_bin_dist": 0.069355924228587
+  },
+  {
+   "episode": 203,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.4203628912043131
+  },
+  {
+   "episode": 204,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.8964148491645052
+  },
+  {
+   "episode": 205,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 29,
+   "success": true,
+   "final_ball_bin_dist": 0.06355751073871851
+  },
+  {
+   "episode": 206,
+   "instruction": "put the red ball into the bin",
+   "commanded": "red",
+   "steps": 20,
+   "success": true,
+   "final_ball_bin_dist": 0.07042771458629485
+  },
+  {
+   "episode": 207,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 40,
+   "success": true,
+   "final_ball_bin_dist": 0.07117018773630657
+  },
+  {
+   "episode": 208,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 42,
+   "success": true,
+   "final_ball_bin_dist": 0.037599685265043245
+  },
+  {
+   "episode": 209,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.1257280251757499
+  },
+  {
+   "episode": 210,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 16,
+   "success": true,
+   "final_ball_bin_dist": 0.08743863380701075
+  },
+  {
+   "episode": 211,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 45,
+   "success": true,
+   "final_ball_bin_dist": 0.06224599683167268
+  },
+  {
+   "episode": 212,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.80859796806626
+  },
+  {
+   "episode": 213,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 45,
+   "success": true,
+   "final_ball_bin_dist": 0.06527647693615013
+  },
+  {
+   "episode": 214,
+   "instruction": "put the red ball into the bin",
+   "commanded": "red",
+   "steps": 15,
+   "success": true,
+   "final_ball_bin_dist": 0.06475045869648773
+  },
+  {
+   "episode": 215,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.395782442546756
+  },
+  {
+   "episode": 216,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 17,
+   "success": true,
+   "final_ball_bin_dist": 0.04295354700562266
+  },
+  {
+   "episode": 217,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 31,
+   "success": true,
+   "final_ball_bin_dist": 0.05169260015136726
+  },
+  {
+   "episode": 218,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.546712695977367
+  },
+  {
+   "episode": 219,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.1601477479208049
+  },
+  {
+   "episode": 220,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.591430381647088
+  },
+  {
+   "episode": 221,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.3389506566742644
+  },
+  {
+   "episode": 222,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.3940583193445133
+  },
+  {
+   "episode": 223,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 49,
+   "success": true,
+   "final_ball_bin_dist": 0.04540571875481479
+  },
+  {
+   "episode": 224,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 35,
+   "success": true,
+   "final_ball_bin_dist": 0.043839130547523024
+  },
+  {
+   "episode": 225,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.1559847770510896
+  },
+  {
+   "episode": 226,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 24,
+   "success": true,
+   "final_ball_bin_dist": 0.0529374288986222
+  },
+  {
+   "episode": 227,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.5505800116143982
+  },
+  {
+   "episode": 228,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.2803414973218141
+  },
+  {
+   "episode": 229,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.1959777184529747
+  },
+  {
+   "episode": 230,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 32,
+   "success": true,
+   "final_ball_bin_dist": 0.07804248526767535
+  },
+  {
+   "episode": 231,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 18,
+   "success": true,
+   "final_ball_bin_dist": 0.06969772708318919
+  },
+  {
+   "episode": 232,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 24,
+   "success": true,
+   "final_ball_bin_dist": 0.05753220137432133
+  },
+  {
+   "episode": 233,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 36,
+   "success": true,
+   "final_ball_bin_dist": 0.08161974506423231
+  },
+  {
+   "episode": 234,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 26,
+   "success": true,
+   "final_ball_bin_dist": 0.06277432462263514
+  },
+  {
+   "episode": 235,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 27,
+   "success": true,
+   "final_ball_bin_dist": 0.05313292137405938
+  },
+  {
+   "episode": 236,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.2037141089996255
+  },
+  {
+   "episode": 237,
+   "instruction": "put the red ball into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.6373838236028793
+  },
+  {
+   "episode": 238,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 24,
+   "success": true,
+   "final_ball_bin_dist": 0.0830768363088568
+  },
+  {
+   "episode": 239,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 22,
+   "success": true,
+   "final_ball_bin_dist": 0.030120971784077053
+  },
+  {
+   "episode": 240,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 29,
+   "success": true,
+   "final_ball_bin_dist": 0.0659065147389894
+  },
+  {
+   "episode": 241,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 32,
+   "success": true,
+   "final_ball_bin_dist": 0.04916416831007434
+  },
+  {
+   "episode": 242,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 63,
+   "success": true,
+   "final_ball_bin_dist": 0.06309704306282182
+  },
+  {
+   "episode": 243,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 44,
+   "success": true,
+   "final_ball_bin_dist": 0.057909415351057446
+  },
+  {
+   "episode": 244,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.5707109834935978
+  },
+  {
+   "episode": 245,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.2836316955789464
+  },
+  {
+   "episode": 246,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.2666422229081382
+  },
+  {
+   "episode": 247,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 32,
+   "success": true,
+   "final_ball_bin_dist": 0.04865443661971422
+  },
+  {
+   "episode": 248,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.0023737076619752
+  },
+  {
+   "episode": 249,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.629637302890036
+  },
+  {
+   "episode": 250,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 37,
+   "success": true,
+   "final_ball_bin_dist": 0.06634461550694724
+  },
+  {
+   "episode": 251,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 22,
+   "success": true,
+   "final_ball_bin_dist": 0.08344206424255217
+  },
+  {
+   "episode": 252,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 47,
+   "success": true,
+   "final_ball_bin_dist": 0.05971378116789062
+  },
+  {
+   "episode": 253,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 22,
+   "success": true,
+   "final_ball_bin_dist": 0.05789830046597168
+  },
+  {
+   "episode": 254,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 35,
+   "success": true,
+   "final_ball_bin_dist": 0.0817776652027766
+  },
+  {
+   "episode": 255,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 60,
+   "success": true,
+   "final_ball_bin_dist": 0.03823405524684467
+  },
+  {
+   "episode": 256,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 27,
+   "success": true,
+   "final_ball_bin_dist": 0.07307063101724973
+  },
+  {
+   "episode": 257,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 34,
+   "success": true,
+   "final_ball_bin_dist": 0.05945706359049609
+  },
+  {
+   "episode": 258,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 32,
+   "success": true,
+   "final_ball_bin_dist": 0.05023141475319679
+  },
+  {
+   "episode": 259,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 22,
+   "success": true,
+   "final_ball_bin_dist": 0.0843919984173851
+  },
+  {
+   "episode": 260,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.1515266469290293
+  },
+  {
+   "episode": 261,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.0011726394264047
+  },
+  {
+   "episode": 262,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.1202214527224792
+  },
+  {
+   "episode": 263,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.08249420692508776
+  },
+  {
+   "episode": 264,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 34,
+   "success": true,
+   "final_ball_bin_dist": 0.0393617604677461
+  },
+  {
+   "episode": 265,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 27,
+   "success": true,
+   "final_ball_bin_dist": 0.05449539163636692
+  },
+  {
+   "episode": 266,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 17,
+   "success": true,
+   "final_ball_bin_dist": 0.07736365835568632
+  },
+  {
+   "episode": 267,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.20012153309012976
+  },
+  {
+   "episode": 268,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.5457278778016456
+  },
+  {
+   "episode": 269,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.06740683514633386
+  },
+  {
+   "episode": 270,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 42,
+   "success": true,
+   "final_ball_bin_dist": 0.044305964844294686
+  },
+  {
+   "episode": 271,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.6682208264207121
+  },
+  {
+   "episode": 272,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.360408125897942
+  },
+  {
+   "episode": 273,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 37,
+   "success": true,
+   "final_ball_bin_dist": 0.041505823082948465
+  },
+  {
+   "episode": 274,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 30,
+   "success": true,
+   "final_ball_bin_dist": 0.05200969718586599
+  },
+  {
+   "episode": 275,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.8974195048342267
+  },
+  {
+   "episode": 276,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 26,
+   "success": true,
+   "final_ball_bin_dist": 0.08130335001037227
+  },
+  {
+   "episode": 277,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 16,
+   "success": true,
+   "final_ball_bin_dist": 0.05897273248937243
+  },
+  {
+   "episode": 278,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 21,
+   "success": true,
+   "final_ball_bin_dist": 0.06333683096556769
+  },
+  {
+   "episode": 279,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 16,
+   "success": true,
+   "final_ball_bin_dist": 0.07383641441782055
+  },
+  {
+   "episode": 280,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 37,
+   "success": true,
+   "final_ball_bin_dist": 0.06040512122153109
+  },
+  {
+   "episode": 281,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.5211332802711957
+  },
+  {
+   "episode": 282,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 69,
+   "success": true,
+   "final_ball_bin_dist": 0.06871577651400029
+  },
+  {
+   "episode": 283,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 19,
+   "success": true,
+   "final_ball_bin_dist": 0.04949477752293047
+  },
+  {
+   "episode": 284,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.6901173875459214
+  },
+  {
+   "episode": 285,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 19,
+   "success": true,
+   "final_ball_bin_dist": 0.07058748432605866
+  },
+  {
+   "episode": 286,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 18,
+   "success": true,
+   "final_ball_bin_dist": 0.08372232052644378
+  },
+  {
+   "episode": 287,
+   "instruction": "put the red ball into the bin",
+   "commanded": "red",
+   "steps": 30,
+   "success": true,
+   "final_ball_bin_dist": 0.08232335095256478
+  },
+  {
+   "episode": 288,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.6601659575642042
+  },
+  {
+   "episode": 289,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 27,
+   "success": true,
+   "final_ball_bin_dist": 0.02698585882998825
+  },
+  {
+   "episode": 290,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.500111308725956
+  },
+  {
+   "episode": 291,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.4472382163300919
+  },
+  {
+   "episode": 292,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.650380596429967
+  },
+  {
+   "episode": 293,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 32,
+   "success": true,
+   "final_ball_bin_dist": 0.07536915657289542
+  },
+  {
+   "episode": 294,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 38,
+   "success": true,
+   "final_ball_bin_dist": 0.06931338174563009
+  },
+  {
+   "episode": 295,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 23,
+   "success": true,
+   "final_ball_bin_dist": 0.06529684023163253
+  },
+  {
+   "episode": 296,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 14,
+   "success": true,
+   "final_ball_bin_dist": 0.04348279890794004
+  },
+  {
+   "episode": 297,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 36,
+   "success": true,
+   "final_ball_bin_dist": 0.04437940588414846
+  },
+  {
+   "episode": 298,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.40620143993636776
+  },
+  {
+   "episode": 299,
+   "instruction": "put the red ball into the bin",
+   "commanded": "red",
+   "steps": 36,
+   "success": true,
+   "final_ball_bin_dist": 0.061072220255057194
+  },
+  {
+   "episode": 300,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 31,
+   "success": true,
+   "final_ball_bin_dist": 0.041660853696766684
+  },
+  {
+   "episode": 301,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.7679562288063109
+  },
+  {
+   "episode": 302,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 24,
+   "success": true,
+   "final_ball_bin_dist": 0.055979407271098104
+  },
+  {
+   "episode": 303,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 52,
+   "success": true,
+   "final_ball_bin_dist": 0.06741572438092334
+  },
+  {
+   "episode": 304,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 51,
+   "success": true,
+   "final_ball_bin_dist": 0.04655882846095259
+  },
+  {
+   "episode": 305,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.850593803359923
+  },
+  {
+   "episode": 306,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 27,
+   "success": true,
+   "final_ball_bin_dist": 0.06249041037541771
+  },
+  {
+   "episode": 307,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.6234914169746888
+  },
+  {
+   "episode": 308,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.4469676738029526
+  },
+  {
+   "episode": 309,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.07522312916398968
+  },
+  {
+   "episode": 310,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 34,
+   "success": true,
+   "final_ball_bin_dist": 0.0655163631052015
+  },
+  {
+   "episode": 311,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.9686285848293341
+  },
+  {
+   "episode": 312,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 25,
+   "success": true,
+   "final_ball_bin_dist": 0.05945302658394823
+  },
+  {
+   "episode": 313,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.3572280081062947
+  },
+  {
+   "episode": 314,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.356789935801704
+  },
+  {
+   "episode": 315,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 49,
+   "success": true,
+   "final_ball_bin_dist": 0.06562918200014546
+  },
+  {
+   "episode": 316,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.0776632826039187
+  },
+  {
+   "episode": 317,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 47,
+   "success": true,
+   "final_ball_bin_dist": 0.05722604315804397
+  },
+  {
+   "episode": 318,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 33,
+   "success": true,
+   "final_ball_bin_dist": 0.06809997315426813
+  },
+  {
+   "episode": 319,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 30,
+   "success": true,
+   "final_ball_bin_dist": 0.09014193615950224
+  },
+  {
+   "episode": 320,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.9243896152833209
+  },
+  {
+   "episode": 321,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 38,
+   "success": true,
+   "final_ball_bin_dist": 0.045310504769451164
+  },
+  {
+   "episode": 322,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 24,
+   "success": true,
+   "final_ball_bin_dist": 0.04081577346660892
+  },
+  {
+   "episode": 323,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 35,
+   "success": true,
+   "final_ball_bin_dist": 0.042764436108282095
+  },
+  {
+   "episode": 324,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 32,
+   "success": true,
+   "final_ball_bin_dist": 0.03546199361336712
+  },
+  {
+   "episode": 325,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 35,
+   "success": true,
+   "final_ball_bin_dist": 0.03815568810014432
+  },
+  {
+   "episode": 326,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.1383875908956023
+  },
+  {
+   "episode": 327,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.8591060325729976
+  },
+  {
+   "episode": 328,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.7469341229022928
+  },
+  {
+   "episode": 329,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 23,
+   "success": true,
+   "final_ball_bin_dist": 0.058053539868786745
+  },
+  {
+   "episode": 330,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 28,
+   "success": true,
+   "final_ball_bin_dist": 0.04382390993573779
+  },
+  {
+   "episode": 331,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.3685086563661222
+  },
+  {
+   "episode": 332,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 39,
+   "success": true,
+   "final_ball_bin_dist": 0.06079073182926062
+  },
+  {
+   "episode": 333,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 9,
+   "success": true,
+   "final_ball_bin_dist": 0.009602464938655868
+  },
+  {
+   "episode": 334,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.16737978265520034
+  },
+  {
+   "episode": 335,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.386208668582868
+  },
+  {
+   "episode": 336,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 25,
+   "success": true,
+   "final_ball_bin_dist": 0.06241733428261022
+  },
+  {
+   "episode": 337,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 30,
+   "success": true,
+   "final_ball_bin_dist": 0.08939057684417728
+  },
+  {
+   "episode": 338,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.1071832689705022
+  },
+  {
+   "episode": 339,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.17777535766245767
+  },
+  {
+   "episode": 340,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.8217232720115506
+  },
+  {
+   "episode": 341,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 35,
+   "success": true,
+   "final_ball_bin_dist": 0.041497505049773835
+  },
+  {
+   "episode": 342,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 33,
+   "success": true,
+   "final_ball_bin_dist": 0.06897990606835458
+  },
+  {
+   "episode": 343,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 20,
+   "success": true,
+   "final_ball_bin_dist": 0.06627144831698732
+  },
+  {
+   "episode": 344,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 24,
+   "success": true,
+   "final_ball_bin_dist": 0.021721309264516223
+  },
+  {
+   "episode": 345,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.11402879776432812
+  },
+  {
+   "episode": 346,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.6788173813623579
+  },
+  {
+   "episode": 347,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.45596902748873464
+  },
+  {
+   "episode": 348,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 32,
+   "success": true,
+   "final_ball_bin_dist": 0.05012339513383002
+  },
+  {
+   "episode": 349,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.3474510671030817
+  },
+  {
+   "episode": 350,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 31,
+   "success": true,
+   "final_ball_bin_dist": 0.05798948328380925
+  },
+  {
+   "episode": 351,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.2654791519615516
+  },
+  {
+   "episode": 352,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 32,
+   "success": true,
+   "final_ball_bin_dist": 0.06358905860167059
+  },
+  {
+   "episode": 353,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 24,
+   "success": true,
+   "final_ball_bin_dist": 0.06842555656859471
+  },
+  {
+   "episode": 354,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.08457307266117972
+  },
+  {
+   "episode": 355,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 36,
+   "success": true,
+   "final_ball_bin_dist": 0.028745195580494088
+  },
+  {
+   "episode": 356,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.3716499710331256
+  },
+  {
+   "episode": 357,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 41,
+   "success": true,
+   "final_ball_bin_dist": 0.06317004503362246
+  },
+  {
+   "episode": 358,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 12,
+   "success": true,
+   "final_ball_bin_dist": 0.06179104860144369
+  },
+  {
+   "episode": 359,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 22,
+   "success": true,
+   "final_ball_bin_dist": 0.05615852726640228
+  },
+  {
+   "episode": 360,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 26,
+   "success": true,
+   "final_ball_bin_dist": 0.07691023919799098
+  },
+  {
+   "episode": 361,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 33,
+   "success": true,
+   "final_ball_bin_dist": 0.07133030938785517
+  },
+  {
+   "episode": 362,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 34,
+   "success": true,
+   "final_ball_bin_dist": 0.08029368214507719
+  },
+  {
+   "episode": 363,
+   "instruction": "put the red ball into the bin",
+   "commanded": "red",
+   "steps": 30,
+   "success": true,
+   "final_ball_bin_dist": 0.06675145902165436
+  },
+  {
+   "episode": 364,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 20,
+   "success": true,
+   "final_ball_bin_dist": 0.06553197621120631
+  },
+  {
+   "episode": 365,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.8608241365149973
+  },
+  {
+   "episode": 366,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 24,
+   "success": true,
+   "final_ball_bin_dist": 0.06773563119202658
+  },
+  {
+   "episode": 367,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 30,
+   "success": true,
+   "final_ball_bin_dist": 0.0605335981785872
+  },
+  {
+   "episode": 368,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 36,
+   "success": true,
+   "final_ball_bin_dist": 0.06502196762104569
+  },
+  {
+   "episode": 369,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.7880804679079652
+  },
+  {
+   "episode": 370,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.2584283809870411
+  },
+  {
+   "episode": 371,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 41,
+   "success": true,
+   "final_ball_bin_dist": 0.05353535994507973
+  },
+  {
+   "episode": 372,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 17,
+   "success": true,
+   "final_ball_bin_dist": 0.03260298753107364
+  },
+  {
+   "episode": 373,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 24,
+   "success": true,
+   "final_ball_bin_dist": 0.04309377782868332
+  },
+  {
+   "episode": 374,
+   "instruction": "put the red ball into the bin",
+   "commanded": "red",
+   "steps": 38,
+   "success": true,
+   "final_ball_bin_dist": 0.0553174620359475
+  },
+  {
+   "episode": 375,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.8527108764899378
+  },
+  {
+   "episode": 376,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.1763942379606214
+  },
+  {
+   "episode": 377,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 12,
+   "success": true,
+   "final_ball_bin_dist": 0.08952707832188112
+  },
+  {
+   "episode": 378,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 46,
+   "success": true,
+   "final_ball_bin_dist": 0.038282284216464804
+  },
+  {
+   "episode": 379,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 25,
+   "success": true,
+   "final_ball_bin_dist": 0.0790668197316098
+  },
+  {
+   "episode": 380,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.330703742035322
+  },
+  {
+   "episode": 381,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 34,
+   "success": true,
+   "final_ball_bin_dist": 0.04490222745781986
+  },
+  {
+   "episode": 382,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 34,
+   "success": true,
+   "final_ball_bin_dist": 0.074982725723004
+  },
+  {
+   "episode": 383,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.7734474463454644
+  },
+  {
+   "episode": 384,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.828769319436722
+  },
+  {
+   "episode": 385,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.2504100115674632
+  },
+  {
+   "episode": 386,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 32,
+   "success": true,
+   "final_ball_bin_dist": 0.06976936425504981
+  },
+  {
+   "episode": 387,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.10415788541408784
+  },
+  {
+   "episode": 388,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.48111639606548406
+  },
+  {
+   "episode": 389,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 32,
+   "success": true,
+   "final_ball_bin_dist": 0.07445263071263639
+  },
+  {
+   "episode": 390,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 27,
+   "success": true,
+   "final_ball_bin_dist": 0.055959538225562384
+  },
+  {
+   "episode": 391,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 30,
+   "success": true,
+   "final_ball_bin_dist": 0.041427662989531266
+  },
+  {
+   "episode": 392,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 13,
+   "success": true,
+   "final_ball_bin_dist": 0.08322298240540389
+  },
+  {
+   "episode": 393,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 45,
+   "success": true,
+   "final_ball_bin_dist": 0.0808098155276708
+  },
+  {
+   "episode": 394,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 25,
+   "success": true,
+   "final_ball_bin_dist": 0.0592155572283456
+  },
+  {
+   "episode": 395,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 38,
+   "success": true,
+   "final_ball_bin_dist": 0.05047131813235859
+  },
+  {
+   "episode": 396,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 9,
+   "success": true,
+   "final_ball_bin_dist": 0.0614162085698188
+  },
+  {
+   "episode": 397,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 33,
+   "success": true,
+   "final_ball_bin_dist": 0.0461902529683671
+  },
+  {
+   "episode": 398,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.9982286916378549
+  },
+  {
+   "episode": 399,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 35,
+   "success": true,
+   "final_ball_bin_dist": 0.08038356748072478
+  },
+  {
+   "episode": 400,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.42667171653354513
+  },
+  {
+   "episode": 401,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 30,
+   "success": true,
+   "final_ball_bin_dist": 0.029201410456147544
+  },
+  {
+   "episode": 402,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 47,
+   "success": true,
+   "final_ball_bin_dist": 0.07392520300313045
+  },
+  {
+   "episode": 403,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.3601901615890547
+  },
+  {
+   "episode": 404,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 19,
+   "success": true,
+   "final_ball_bin_dist": 0.0576223466647428
+  },
+  {
+   "episode": 405,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.9669613426031984
+  },
+  {
+   "episode": 406,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.20109748022013907
+  },
+  {
+   "episode": 407,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 32,
+   "success": true,
+   "final_ball_bin_dist": 0.06604910299577404
+  },
+  {
+   "episode": 408,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.8287537219465035
+  },
+  {
+   "episode": 409,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.08934156166907795
+  },
+  {
+   "episode": 410,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 20,
+   "success": true,
+   "final_ball_bin_dist": 0.07170586024676326
+  },
+  {
+   "episode": 411,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 33,
+   "success": true,
+   "final_ball_bin_dist": 0.08743666043058043
+  },
+  {
+   "episode": 412,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 35,
+   "success": true,
+   "final_ball_bin_dist": 0.048075940492771335
+  },
+  {
+   "episode": 413,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 42,
+   "success": true,
+   "final_ball_bin_dist": 0.07772989458764533
+  },
+  {
+   "episode": 414,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 40,
+   "success": true,
+   "final_ball_bin_dist": 0.061607221887435164
+  },
+  {
+   "episode": 415,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.6940007503775159
+  },
+  {
+   "episode": 416,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.088577216025132
+  },
+  {
+   "episode": 417,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 25,
+   "success": true,
+   "final_ball_bin_dist": 0.06278503604722999
+  },
+  {
+   "episode": 418,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.6854563760377865
+  },
+  {
+   "episode": 419,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 43,
+   "success": true,
+   "final_ball_bin_dist": 0.044255323662156065
+  },
+  {
+   "episode": 420,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.4610383236912828
+  },
+  {
+   "episode": 421,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 14,
+   "success": true,
+   "final_ball_bin_dist": 0.06576490231746562
+  },
+  {
+   "episode": 422,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 15,
+   "success": true,
+   "final_ball_bin_dist": 0.08306309437176392
+  },
+  {
+   "episode": 423,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 28,
+   "success": true,
+   "final_ball_bin_dist": 0.058093650514688074
+  },
+  {
+   "episode": 424,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 31,
+   "success": true,
+   "final_ball_bin_dist": 0.060494554234491335
+  },
+  {
+   "episode": 425,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 42,
+   "success": true,
+   "final_ball_bin_dist": 0.03757097609602297
+  },
+  {
+   "episode": 426,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.09618581751227678
+  },
+  {
+   "episode": 427,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 14,
+   "success": true,
+   "final_ball_bin_dist": 0.04535124272923331
+  },
+  {
+   "episode": 428,
+   "instruction": "put the red ball into the bin",
+   "commanded": "red",
+   "steps": 21,
+   "success": true,
+   "final_ball_bin_dist": 0.05834536768926144
+  },
+  {
+   "episode": 429,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 39,
+   "success": true,
+   "final_ball_bin_dist": 0.04509917613247055
+  },
+  {
+   "episode": 430,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 19,
+   "success": true,
+   "final_ball_bin_dist": 0.06051334577367342
+  },
+  {
+   "episode": 431,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 38,
+   "success": true,
+   "final_ball_bin_dist": 0.03483336914416262
+  },
+  {
+   "episode": 432,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.12096798644007324
+  },
+  {
+   "episode": 433,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 28,
+   "success": true,
+   "final_ball_bin_dist": 0.054349073911698145
+  },
+  {
+   "episode": 434,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.0883877392847362
+  },
+  {
+   "episode": 435,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.5644610020398655
+  },
+  {
+   "episode": 436,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 39,
+   "success": true,
+   "final_ball_bin_dist": 0.05346059476169139
+  },
+  {
+   "episode": 437,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 34,
+   "success": true,
+   "final_ball_bin_dist": 0.0643460928521294
+  },
+  {
+   "episode": 438,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 25,
+   "success": true,
+   "final_ball_bin_dist": 0.06648099408370384
+  },
+  {
+   "episode": 439,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.9312764142112838
+  },
+  {
+   "episode": 440,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 32,
+   "success": true,
+   "final_ball_bin_dist": 0.06751459221702069
+  },
+  {
+   "episode": 441,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 30,
+   "success": true,
+   "final_ball_bin_dist": 0.07442714022711729
+  },
+  {
+   "episode": 442,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.9065160726447782
+  },
+  {
+   "episode": 443,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 41,
+   "success": true,
+   "final_ball_bin_dist": 0.04931135080195306
+  },
+  {
+   "episode": 444,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 36,
+   "success": true,
+   "final_ball_bin_dist": 0.06446307687309469
+  },
+  {
+   "episode": 445,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 12,
+   "success": true,
+   "final_ball_bin_dist": 0.03728939121384628
+  },
+  {
+   "episode": 446,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.222604586546933
+  },
+  {
+   "episode": 447,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 31,
+   "success": true,
+   "final_ball_bin_dist": 0.07280064716753779
+  },
+  {
+   "episode": 448,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 68,
+   "success": true,
+   "final_ball_bin_dist": 0.07447535375862725
+  },
+  {
+   "episode": 449,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.1134024011484905
+  },
+  {
+   "episode": 450,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 42,
+   "success": true,
+   "final_ball_bin_dist": 0.056593995282405524
+  },
+  {
+   "episode": 451,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 32,
+   "success": true,
+   "final_ball_bin_dist": 0.050192823286815264
+  },
+  {
+   "episode": 452,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 30,
+   "success": true,
+   "final_ball_bin_dist": 0.06141887973468026
+  },
+  {
+   "episode": 453,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.9921025571776597
+  },
+  {
+   "episode": 454,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 23,
+   "success": true,
+   "final_ball_bin_dist": 0.06759622717429146
+  },
+  {
+   "episode": 455,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 29,
+   "success": true,
+   "final_ball_bin_dist": 0.027288069920528273
+  },
+  {
+   "episode": 456,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.9438468323259729
+  },
+  {
+   "episode": 457,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 17,
+   "success": true,
+   "final_ball_bin_dist": 0.020271479874227834
+  },
+  {
+   "episode": 458,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.08548627586732258
+  },
+  {
+   "episode": 459,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 44,
+   "success": true,
+   "final_ball_bin_dist": 0.04695091068010115
+  },
+  {
+   "episode": 460,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.2707318719432183
+  },
+  {
+   "episode": 461,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 28,
+   "success": true,
+   "final_ball_bin_dist": 0.02023297814487206
+  },
+  {
+   "episode": 462,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.08207424091795572
+  },
+  {
+   "episode": 463,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.7399135208111
+  },
+  {
+   "episode": 464,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.114066473953775
+  },
+  {
+   "episode": 465,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 27,
+   "success": true,
+   "final_ball_bin_dist": 0.08094505910971543
+  },
+  {
+   "episode": 466,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 17,
+   "success": true,
+   "final_ball_bin_dist": 0.056327362369208676
+  },
+  {
+   "episode": 467,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 29,
+   "success": true,
+   "final_ball_bin_dist": 0.05762042789188537
+  },
+  {
+   "episode": 468,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 33,
+   "success": true,
+   "final_ball_bin_dist": 0.03757995469812622
+  },
+  {
+   "episode": 469,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 43,
+   "success": true,
+   "final_ball_bin_dist": 0.09222848542136643
+  },
+  {
+   "episode": 470,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 56,
+   "success": true,
+   "final_ball_bin_dist": 0.04877663830536745
+  },
+  {
+   "episode": 471,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 34,
+   "success": true,
+   "final_ball_bin_dist": 0.06694959275559464
+  },
+  {
+   "episode": 472,
+   "instruction": "grab the red ball and place it in the box",
+   "commanded": "red",
+   "steps": 26,
+   "success": true,
+   "final_ball_bin_dist": 0.0732687625201835
+  },
+  {
+   "episode": 473,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.654510829013298
+  },
+  {
+   "episode": 474,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.302629236102006
+  },
+  {
+   "episode": 475,
+   "instruction": "pick the red ball and put it in the basket",
+   "commanded": "red",
+   "steps": 30,
+   "success": true,
+   "final_ball_bin_dist": 0.05259170335015282
+  },
+  {
+   "episode": 476,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 16,
+   "success": true,
+   "final_ball_bin_dist": 0.06328593120044476
+  },
+  {
+   "episode": 477,
+   "instruction": "put the red ball into the bin",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.8735574564580081
+  },
+  {
+   "episode": 478,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 19,
+   "success": true,
+   "final_ball_bin_dist": 0.06855718370654666
+  },
+  {
+   "episode": 479,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.6298885388932425
+  },
+  {
+   "episode": 480,
+   "instruction": "fetch the blue ball and drop it into the bin",
+   "commanded": "blue",
+   "steps": 31,
+   "success": true,
+   "final_ball_bin_dist": 0.05612210636198277
+  },
+  {
+   "episode": 481,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 26,
+   "success": true,
+   "final_ball_bin_dist": 0.06865388289803309
+  },
+  {
+   "episode": 482,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 26,
+   "success": true,
+   "final_ball_bin_dist": 0.03960363128577129
+  },
+  {
+   "episode": 483,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 46,
+   "success": true,
+   "final_ball_bin_dist": 0.09700292864412143
+  },
+  {
+   "episode": 484,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 27,
+   "success": true,
+   "final_ball_bin_dist": 0.054912620223380434
+  },
+  {
+   "episode": 485,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 27,
+   "success": true,
+   "final_ball_bin_dist": 0.03329576354450705
+  },
+  {
+   "episode": 486,
+   "instruction": "fetch the green ball and drop it into the bin",
+   "commanded": "green",
+   "steps": 19,
+   "success": true,
+   "final_ball_bin_dist": 0.0575146650369232
+  },
+  {
+   "episode": 487,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.9188705948718291
+  },
+  {
+   "episode": 488,
+   "instruction": "pick the green ball and put it in the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 0.9272281396646521
+  },
+  {
+   "episode": 489,
+   "instruction": "put the green ball into the bin",
+   "commanded": "green",
+   "steps": 22,
+   "success": true,
+   "final_ball_bin_dist": 0.07417060464707301
+  },
+  {
+   "episode": 490,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.3068351457515033
+  },
+  {
+   "episode": 491,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.2139301075887794
+  },
+  {
+   "episode": 492,
+   "instruction": "take the blue ball to the basket",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.6437417023718341
+  },
+  {
+   "episode": 493,
+   "instruction": "take the green ball to the basket",
+   "commanded": "green",
+   "steps": 44,
+   "success": true,
+   "final_ball_bin_dist": 0.053251238044913524
+  },
+  {
+   "episode": 494,
+   "instruction": "grab the green ball and place it in the box",
+   "commanded": "green",
+   "steps": 36,
+   "success": true,
+   "final_ball_bin_dist": 0.03502438410585086
+  },
+  {
+   "episode": 495,
+   "instruction": "pick the blue ball and put it in the basket",
+   "commanded": "blue",
+   "steps": 25,
+   "success": true,
+   "final_ball_bin_dist": 0.05034517028673107
+  },
+  {
+   "episode": 496,
+   "instruction": "put the blue ball into the bin",
+   "commanded": "blue",
+   "steps": 43,
+   "success": true,
+   "final_ball_bin_dist": 0.0675011217416621
+  },
+  {
+   "episode": 497,
+   "instruction": "grab the blue ball and place it in the box",
+   "commanded": "blue",
+   "steps": 90,
+   "success": false,
+   "final_ball_bin_dist": 1.3235168051397082
+  },
+  {
+   "episode": 498,
+   "instruction": "take the red ball to the basket",
+   "commanded": "red",
+   "steps": 16,
+   "success": true,
+   "final_ball_bin_dist": 0.03789804097843516
+  },
+  {
+   "episode": 499,
+   "instruction": "fetch the red ball and drop it into the bin",
+   "commanded": "red",
+   "steps": 23,
+   "success": true,
+   "final_ball_bin_dist": 0.048512975800324695
+  }
+ ],
+ "comparison": {
+  "instruction": "put the blue ball into the bin",
+  "commanded": "blue",
+  "balls": [
+   [
+    "red",
+    [
+     0.016445421023906216,
+     0.8709449385513259
+    ]
+   ],
+   [
+    "green",
+    [
+     0.32974866069137443,
+     -0.6829603170520331
+    ]
+   ],
+   [
+    "blue",
+    [
+     -0.3940502631596628,
+     -0.5527606529693203
+    ]
+   ]
+  ],
+  "bin_pos": [
+   0.6373923120338304,
+   0.2530173203805278
+  ],
+  "bin_radius": 0.2,
+  "q0": [
+   2.192442507735665,
+   -1.2899513626706542
+  ],
+  "vla_ee_path": [
+   [
+    0.02050537316915968,
+    0.8787866248499865
+   ],
+   [
+    0.07439074290144554,
+    0.826206443845874
+   ],
+   [
+    0.06862302354587452,
+    0.7748550320623664
+   ],
+   [
+    0.011322018532270495,
+    0.7359638727414721
+   ],
+   [
+    -0.059291054823956024,
+    0.7059818066192842
+   ],
+   [
+    -0.15457339651414104,
+    0.6871585908497104
+   ],
+   [
+    -0.25949741003099724,
+    0.6599602787857353
+   ],
+   [
+    -0.353620799182393,
+    0.6142106243077927
+   ],
+   [
+    -0.4359540489143773,
+    0.553986685663015
+   ],
+   [
+    -0.506165067220272,
+    0.48274873407810337
+   ],
+   [
+    -0.563947809556942,
+    0.4026075172066302
+   ],
+   [
+    -0.6190926266237848,
+    0.31385080563230683
+   ],
+   [
+    -0.6646636028745845,
+    0.2159755921329487
+   ],
+   [
+    -0.6900793437699415,
+    0.11424004488154677
+   ],
+   [
+    -0.6956394856236703,
+    0.013220263930189657
+   ],
+   [
+    -0.6870004226511239,
+    -0.08746976989258576
+   ],
+   [
+    -0.6582990884784269,
+    -0.1776637397893317
+   ],
+   [
+    -0.6226501800211528,
+    -0.27019985727379725
+   ],
+   [
+    -0.576270974194625,
+    -0.3620467606061688
+   ],
+   [
+    -0.5156380739139317,
+    -0.44058984036238147
+   ],
+   [
+    -0.4541577703175324,
+    -0.4998096621455806
+   ],
+   [
+    -0.4287808049898403,
+    -0.5188353964324206
+   ],
+   [
+    -0.3457354092637937,
+    -0.5941183804711964
+   ],
+   [
+    -0.2533890760461727,
+    -0.6402119703680186
+   ],
+   [
+    -0.15297324160320386,
+    -0.6762102560242669
+   ],
+   [
+    -0.04958146179406331,
+    -0.6929164657223275
+   ],
+   [
+    0.05013720922649967,
+    -0.6883573524469911
+   ],
+   [
+    0.149668741974746,
+    -0.6713284064803431
+   ],
+   [
+    0.24621038205629991,
+    -0.6409272864640824
+   ],
+   [
+    0.3312916313107048,
+    -0.5943759092171771
+   ],
+   [
+    0.41106093407779565,
+    -0.5374764297033096
+   ],
+   [
+    0.4850470442869758,
+    -0.4704571030475461
+   ],
+   [
+    0.5483589198800524,
+    -0.39400160611324475
+   ],
+   [
+    0.5982288042842212,
+    -0.3094348262402341
+   ],
+   [
+    0.6334405078702726,
+    -0.21901179501309348
+   ],
+   [
+    0.6598364340643283,
+    -0.12324281795425329
+   ],
+   [
+    0.6683743046368857,
+    -0.027678808802959087
+   ],
+   [
+    0.6658010434982082,
+    0.06215900044821682
+   ],
+   [
+    0.6522134348512635,
+    0.13139333723368923
+   ],
+   [
+    0.6365810816401902,
+    0.17221168420951305
+   ],
+   [
+    0.6293398614289879,
+    0.19338986252033513
+   ],
+   [
+    0.6278268417742029,
+    0.20067066346035073
+   ]
+  ],
+  "vla_ball_path": [
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.3940502631596628,
+    -0.5527606529693203
+   ],
+   [
+    -0.4287808049898403,
+    -0.5188353964324206
+   ],
+   [
+    -0.3457354092637937,
+    -0.5941183804711964
+   ],
+   [
+    -0.2533890760461727,
+    -0.6402119703680186
+   ],
+   [
+    -0.15297324160320386,
+    -0.6762102560242669
+   ],
+   [
+    -0.04958146179406331,
+    -0.6929164657223275
+   ],
+   [
+    0.05013720922649967,
+    -0.6883573524469911
+   ],
+   [
+    0.149668741974746,
+    -0.6713284064803431
+   ],
+   [
+    0.24621038205629991,
+    -0.6409272864640824
+   ],
+   [
+    0.3312916313107048,
+    -0.5943759092171771
+   ],
+   [
+    0.41106093407779565,
+    -0.5374764297033096
+   ],
+   [
+    0.4850470442869758,
+    -0.4704571030475461
+   ],
+   [
+    0.5483589198800524,
+    -0.39400160611324475
+   ],
+   [
+    0.5982288042842212,
+    -0.3094348262402341
+   ],
+   [
+    0.6334405078702726,
+    -0.21901179501309348
+   ],
+   [
+    0.6598364340643283,
+    -0.12324281795425329
+   ],
+   [
+    0.6683743046368857,
+    -0.027678808802959087
+   ],
+   [
+    0.6658010434982082,
+    0.06215900044821682
+   ],
+   [
+    0.6522134348512635,
+    0.13139333723368923
+   ],
+   [
+    0.6365810816401902,
+    0.17221168420951305
+   ],
+   [
+    0.6293398614289879,
+    0.19338986252033513
+   ],
+   [
+    0.6293398614289879,
+    0.19338986252033513
+   ]
+  ],
+  "expert_ee_path": [
+   [
+    0.02050537316915968,
+    0.8787866248499865
+   ],
+   [
+    -0.04271269485600915,
+    0.8259002019811675
+   ],
+   [
+    -0.09731764385556402,
+    0.764160446608714
+   ],
+   [
+    -0.15438557884237386,
+    0.7043882514082938
+   ],
+   [
+    -0.23171751685740022,
+    0.6584942857261695
+   ],
+   [
+    -0.3150630003799206,
+    0.6110990502760578
+   ],
+   [
+    -0.3969713379251071,
+    0.5554959815913675
+   ],
+   [
+    -0.472803139184275,
+    0.48957086448948006
+   ],
+   [
+    -0.5394184673229353,
+    0.41343499072832735
+   ],
+   [
+    -0.5945952568591628,
+    0.3282723580301018
+   ],
+   [
+    -0.636736653112211,
+    0.2358075736104462
+   ],
+   [
+    -0.6647245102819425,
+    0.13805703475211545
+   ],
+   [
+    -0.6778498141941616,
+    0.037200669138564235
+   ],
+   [
+    -0.6757809589255602,
+    -0.06449794398682768
+   ],
+   [
+    -0.6585479163870874,
+    -0.16475303974395084
+   ],
+   [
+    -0.6265304891445826,
+    -0.2613111810605846
+   ],
+   [
+    -0.5804446388018268,
+    -0.3520025392893273
+   ],
+   [
+    -0.5213240735624071,
+    -0.4347895782411168
+   ],
+   [
+    -0.4863795328803527,
+    -0.4735561970043199
+   ],
+   [
+    -0.46019472254398086,
+    -0.4990402462338164
+   ],
+   [
+    -0.4410673953188326,
+    -0.5160230446498895
+   ],
+   [
+    -0.3584562278234819,
+    -0.5809745924777221
+   ],
+   [
+    -0.26703033113857144,
+    -0.6301282957243015
+   ],
+   [
+    -0.16946361793674797,
+    -0.6638559274441991
+   ],
+   [
+    -0.06811507194313471,
+    -0.6820983607813556
+   ],
+   [
+    0.034713332525641294,
+    -0.6847676262559104
+   ],
+   [
+    0.13672275444539173,
+    -0.6719485530212747
+   ],
+   [
+    0.2356367409958759,
+    -0.6439927098850335
+   ],
+   [
+    0.3292446255297188,
+    -0.6015552779752716
+   ],
+   [
+    0.4154507919277669,
+    -0.545600757650004
+   ],
+   [
+    0.49232294910834706,
+    -0.47739041482349404
+   ],
+   [
+    0.558136679115627,
+    -0.3984579250271292
+   ],
+   [
+    0.6114149440496439,
+    -0.3105766186909298
+   ],
+   [
+    0.6509617178899978,
+    -0.21572035464603806
+   ],
+   [
+    0.6758890986564546,
+    -0.11601947138854113
+   ],
+   [
+    0.6856373797194041,
+    -0.013713051851239999
+   ],
+   [
+    0.6799876851028684,
+    0.08890132251014166
+   ],
+   [
+    0.6715035035950729,
+    0.1391752483029262
+   ],
+   [
+    0.6633525277256724,
+    0.1739256584639568
+   ],
+   [
+    0.6565760873194326,
+    0.19797615062054585
+   ],
+   [
+    0.6513133584638189,
+    0.21465699732421933
+   ],
+   [
+    0.6473771232600045,
+    0.22625114281453212
+   ]
+  ],
+  "vla_steps": 41,
+  "expert_steps": 41,
+  "vla_success": true,
+  "expert_success": true
+ },
+ "ckpt": "exp_grpo_reward\\orig\\pocketvla-3m-grpo"
+}

@@ -27,7 +27,10 @@ from . import visualize
 
 
 def _episode_reward(info: dict, cfg: Config) -> float:
-    """Scalarize one rollout: success dominates, speed/grasp/distance break ties."""
+    """Scalarize one rollout: success dominates, speed/grasp/distance break ties.
+    v2 (grpo.reward_version) adds reach shaping: a grasp-progress bonus for
+    bringing the EE close to the commanded ball — the "never grasped" failure
+    bucket had no gradient signal under v1."""
     r = 0.0
     if info["success"]:
         r += 1.0
@@ -37,6 +40,9 @@ def _episode_reward(info: dict, cfg: Config) -> float:
     r -= 0.1 * min(1.0, info["ball_bin_dist"] / cfg.bin_radius)      # closer to the bin is better
     if info["grasped_wrong"]:
         r -= 0.3
+    if cfg.grpo_reward_version == "v2":
+        reach = 1.0 - min(1.0, info["min_ee_dist"] / (2.0 * cfg.grasp_thresh))
+        r += 0.2 * max(0.0, reach)      # reach shaping, capped below the success bonus
     return r
 
 

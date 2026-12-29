@@ -1,0 +1,90 @@
+﻿diff --git a/pvla/config.py b/pvla/config.py
+index dbdb0cf..ed34ca3 100644
+--- a/pvla/config.py
++++ b/pvla/config.py
+@@ -55,6 +55,7 @@ _SECTIONS = {
+              "eval_every": "grpo_eval_every", "gifs": "grpo_gifs",
+              "kl_coef": "grpo_kl_coef", "early_stop": "grpo_early_stop",
+              "aux_weight": "grpo_aux_weight",
++             "reward_version": "grpo_reward_version",
+              "steps_per_domain": "grpo_steps_per_domain",
+              "output_dir": "grpo_train_dir"},
+ }
+@@ -130,6 +131,7 @@ class Config:
+     grpo_kl_coef: float = 2.0            # anchor-to-SFT loss coefficient (stability)
+     grpo_early_stop: int = 10            # stop when mean reward is stuck this many iterations
+     grpo_aux_weight: float = 0.5         # aux-consistency loss weight in GRPO (0 = off)
++    grpo_reward_version: str = "v1"      # episode reward: v1 = original, v2 = v1 + reach shaping
+     grpo_steps_per_domain: int = 20      # gradient steps per iteration (one ID scenario each)
+     grpo_train_dir: str | None = None    # per-size GRPO artifacts root (yaml grpo.output_dir)
+ 
+diff --git a/pvla/grpo.py b/pvla/grpo.py
+index f31349a..2ba1b36 100644
+--- a/pvla/grpo.py
++++ b/pvla/grpo.py
+@@ -27,7 +27,10 @@ from . import visualize
+ 
+ 
+ def _episode_reward(info: dict, cfg: Config) -> float:
+-    """Scalarize one rollout: success dominates, speed/grasp/distance break ties."""
++    """Scalarize one rollout: success dominates, speed/grasp/distance break ties.
++    v2 (grpo.reward_version) adds reach shaping: a grasp-progress bonus for
++    bringing the EE close to the commanded ball — the "never grasped" failure
++    bucket had no gradient signal under v1."""
+     r = 0.0
+     if info["success"]:
+         r += 1.0
+@@ -37,6 +40,9 @@ def _episode_reward(info: dict, cfg: Config) -> float:
+     r -= 0.1 * min(1.0, info["ball_bin_dist"] / cfg.bin_radius)      # closer to the bin is better
+     if info["grasped_wrong"]:
+         r -= 0.3
++    if cfg.grpo_reward_version == "v2":
++        reach = 1.0 - min(1.0, info["min_ee_dist"] / (2.0 * cfg.grasp_thresh))
++        r += 0.2 * max(0.0, reach)      # reach shaping, capped below the success bonus
+     return r
+ 
+ 
+diff --git a/pvla/sim/arm2d.py b/pvla/sim/arm2d.py
+index e6f2d6f..3eb85db 100644
+--- a/pvla/sim/arm2d.py
++++ b/pvla/sim/arm2d.py
+@@ -63,6 +63,7 @@ class Arm2DPickPlace:
+         self.ever_held_commanded = False
+         self.ever_held_wrong = False
+         self.min_ball_bin_dist = float("inf")
++        self.min_ee_dist = float("inf")    # min EE-to-commanded-ball distance (reach progress)
+         self.t = 0
+ 
+     # ---------- Kinematics ----------
+@@ -138,6 +139,7 @@ class Arm2DPickPlace:
+         self.ever_held_commanded = False
+         self.ever_held_wrong = False
+         self.min_ball_bin_dist = float("inf")
++        self.min_ee_dist = float("inf")    # min EE-to-commanded-ball distance (reach progress)
+         self.t = 0
+         return self._obs()
+ 
+@@ -166,6 +168,7 @@ class Arm2DPickPlace:
+         self.ever_held_commanded = False
+         self.ever_held_wrong = False
+         self.min_ball_bin_dist = float("inf")
++        self.min_ee_dist = float("inf")    # min EE-to-commanded-ball distance (reach progress)
+         self.t = 0
+         return self._obs()
+ 
+@@ -247,6 +250,7 @@ class Arm2DPickPlace:
+         overlap = circle_overlap_frac(ball_bin, cfg.ball_radius, cfg.bin_radius)
+         success = bool(self.held is None and overlap >= cfg.place_overlap_frac)
+         dist = float(np.hypot(*(self.ee - self.target_pos)))
++        self.min_ee_dist = min(self.min_ee_dist, dist)
+         done = bool(success or self.t >= cfg.max_steps)
+         # shaped reward (informational only; training uses BC/GRPO with its own reward)
+         phase_target = self.bin_pos if self.held is not None else self.target_pos
+@@ -267,6 +271,7 @@ class Arm2DPickPlace:
+             "grasped_right": self.ever_held_commanded,
+             "grasped_wrong": self.ever_held_wrong,
+             "min_ball_bin_dist": self.min_ball_bin_dist,
++            "min_ee_dist": self.min_ee_dist,
+             "ee": self.ee.copy(),
+         }
+         return self._obs(), reward, done, info

@@ -55,6 +55,7 @@ _SECTIONS = {
              "eval_every": "grpo_eval_every", "gifs": "grpo_gifs",
              "kl_coef": "grpo_kl_coef", "early_stop": "grpo_early_stop",
              "aux_weight": "grpo_aux_weight",
+             "reward_version": "grpo_reward_version",
              "steps_per_domain": "grpo_steps_per_domain",
              "output_dir": "grpo_train_dir"},
 }
@@ -130,6 +131,7 @@ class Config:
     grpo_kl_coef: float = 2.0            # anchor-to-SFT loss coefficient (stability)
     grpo_early_stop: int = 10            # stop when mean reward is stuck this many iterations
     grpo_aux_weight: float = 0.5         # aux-consistency loss weight in GRPO (0 = off)
+    grpo_reward_version: str = "v1"      # episode reward: v1 = original, v2 = v1 + reach shaping
     grpo_steps_per_domain: int = 20      # gradient steps per iteration (one ID scenario each)
     grpo_train_dir: str | None = None    # per-size GRPO artifacts root (yaml grpo.output_dir)
 

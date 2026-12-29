@@ -5,3 +5,10 @@ outputs*/
 .venv/
 *.pt
 *.npz
+.idea/
+.vscode/
+.DS_Store
+smoke/
+smoke_lr/
+lab*.py
+peek.py

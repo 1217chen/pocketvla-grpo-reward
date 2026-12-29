@@ -63,6 +63,7 @@ class Arm2DPickPlace:
         self.ever_held_commanded = False
         self.ever_held_wrong = False
         self.min_ball_bin_dist = float("inf")
+        self.min_ee_dist = float("inf")    # min EE-to-commanded-ball distance (reach progress)
         self.t = 0
 
     # ---------- Kinematics ----------
@@ -138,6 +139,7 @@ class Arm2DPickPlace:
         self.ever_held_commanded = False
         self.ever_held_wrong = False
         self.min_ball_bin_dist = float("inf")
+        self.min_ee_dist = float("inf")    # min EE-to-commanded-ball distance (reach progress)
         self.t = 0
         return self._obs()
 
@@ -166,6 +168,7 @@ class Arm2DPickPlace:
         self.ever_held_commanded = False
         self.ever_held_wrong = False
         self.min_ball_bin_dist = float("inf")
+        self.min_ee_dist = float("inf")    # min EE-to-commanded-ball distance (reach progress)
         self.t = 0
         return self._obs()
 
@@ -247,6 +250,7 @@ class Arm2DPickPlace:
         overlap = circle_overlap_frac(ball_bin, cfg.ball_radius, cfg.bin_radius)
         success = bool(self.held is None and overlap >= cfg.place_overlap_frac)
         dist = float(np.hypot(*(self.ee - self.target_pos)))
+        self.min_ee_dist = min(self.min_ee_dist, dist)
         done = bool(success or self.t >= cfg.max_steps)
         # shaped reward (informational only; training uses BC/GRPO with its own reward)
         phase_target = self.bin_pos if self.held is not None else self.target_pos
@@ -267,6 +271,7 @@ class Arm2DPickPlace:
             "grasped_right": self.ever_held_commanded,
             "grasped_wrong": self.ever_held_wrong,
             "min_ball_bin_dist": self.min_ball_bin_dist,
+            "min_ee_dist": self.min_ee_dist,
             "ee": self.ee.copy(),
         }
         return self._obs(), reward, done, info
